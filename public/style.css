@@ -1,0 +1,129 @@
+html {
+    color-scheme: dark;
+}
+
+body {
+    background: #121212;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    color: #e0e0e0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+/* ===== HEADER ===== */
+h1 {
+    font-size: 34px;
+    text-align: center;
+    font-weight: 600;
+    margin-top: 50px;
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+    color: #fff;
+}
+
+/* ===== FORM ===== */
+form {
+    background: #1c1c1c;
+    padding: 32px 40px;
+    border-radius: 10px;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.25);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 30px 0;
+    min-width: 280px;
+    width: 420px;
+    max-width: 420px;
+}
+
+form label {
+    margin-bottom: 10px;
+    font-weight: 500;
+    color: #aaa;
+    font-size: 15px;
+}
+
+form input[type="file"] {
+    margin-bottom: 18px;
+    background: #2a2a2a;
+    border: 1px solid #333;
+    border-radius: 6px;
+    padding: 8px;
+    font-size: 14px;
+    width: 420px;
+    cursor: pointer;
+    color: #ddd;
+}
+
+form input[type="file"]:hover {
+    border: 1px solid #555;
+}
+
+form button {
+    background: #4a90e2;
+    color: #fff;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: background 0.2s, transform 0.2s;
+    letter-spacing: 0.5px;
+}
+
+form button:hover {
+    background: #3a78c2;
+    transform: scale(1.02);
+}
+
+/* ===== SUCCESS / ERROR PAGES ===== */
+.message {
+    max-width: 480px;
+    margin: 48px auto;
+    padding: 28px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 16px;
+    line-height: 22px;
+    background: #1c1c1c;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+}
+
+.message.success {
+    border-left: 5px solid #2e7d32;
+    color: #a5d6a7;
+}
+
+.message.error {
+    border-left: 5px solid #c62828;
+    color: #ef9a9a;
+}
+
+.message h2 {
+    margin-top: 0;
+    margin-bottom: 16px;
+    font-size: 22px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.message a {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 8px 18px;
+    background: #4a90e2;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background 0.2s;
+    font-size: 14px;
+}
+
+.message a:hover {
+    background: #3a78c2;
+}
